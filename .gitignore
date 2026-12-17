@@ -1,0 +1,12 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+runs/
+logs/
+*.log
+
+/data_kaggle/
+/archive.zip
+/transfer_learning.pt
