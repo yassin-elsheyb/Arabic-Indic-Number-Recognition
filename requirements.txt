@@ -1,0 +1,8 @@
+# PyTorch: for an NVIDIA GPU, install the CUDA build first from
+# https://pytorch.org/get-started/locally/ ; plain `pip install torch` also works (CPU).
+torch>=2.0
+torchvision>=0.15
+opencv-python>=4.8
+numpy
+pandas
+gradio>=4.0

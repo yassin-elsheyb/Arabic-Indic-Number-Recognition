@@ -9,4 +9,5 @@ logs/
 
 /data_kaggle/
 /archive.zip
-/transfer_learning.pt
+/debug_boxes.jpg
+/debug_crops.png
